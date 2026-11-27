@@ -1,0 +1,6 @@
+{
+  "name": "Saphir Dental — Семейная премиум-стоматология в Бишкеке",
+  "description": "Премиальная семейная стоматология полного цикла в Бишкеке: имплантация, виниры E-max, лечение под микроскопом Zeiss и бережная детская стоматология с 3D-диагностикой.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
